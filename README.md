@@ -5,7 +5,7 @@
 
 A production-oriented local AI prototype for pharmaceutical supply-chain decision support, developed using synthetic data.
 
-Independent portfolio project. Not affiliated with Uniphar or validated for real pharmaceutical operations.
+Independent portfolio project. Not affiliated or validated for real pharmaceutical operations.
 
 ## Business Problem
 
