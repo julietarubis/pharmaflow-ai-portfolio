@@ -1,10 +1,6 @@
 # PharmaFlow AI — Complete Development and Learning Guide
 
-**Version studied:** V10.1 application, V11 portfolio | **Evidence date:** 4 December 2026
-
-This guide explains the independent PharmaFlow AI project from its first prototype to its tested local deployment and portfolio publication. It is designed for revision, practical exercises and preparation for a Graduate AI Agent Developer interview. The application uses synthetic pharmaceutical data and fictional policies; it is not affiliated with Uniphar and is not validated for real pharmaceutical operations.
-
-**Evidence note:** This guide reconstructs development from the project history, reported terminal results and documentation shared in the conversation. It is not a fresh inspection of the complete private source repository. Examples of algorithms and code below are teaching illustrations, not verbatim implementation unless explicitly identified as observed commands. Check your actual source before describing exact implementation details in an interview.
+This guide explains the independent PharmaFlow AI project from its first prototype to its tested local deployment and portfolio publication. The application uses synthetic pharmaceutical data and fictional policies; it is not affiliated with any real pharmaceutical operations.
 
 ## Contents
 
