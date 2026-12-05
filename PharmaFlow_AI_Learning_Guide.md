@@ -19,9 +19,7 @@ This guide explains the independent PharmaFlow AI project from its first prototy
 13. [V11 — Portfolio and Git](#13-v11--portfolio-and-git)
 14. [Practical operating guide](#14-practical-operating-guide)
 15. [Troubleshooting and lessons learned](#15-troubleshooting-and-lessons-learned)
-16. [Interview preparation](#16-interview-preparation)
-17. [Study plan and exercises](#17-study-plan-and-exercises)
-18. [Glossary and evidence checklist](#18-glossary-and-evidence-checklist)
+16. [Glossary and evidence checklist](#18-glossary-and-evidence-checklist)
 
 ## 1. Project purpose and architecture
 
@@ -524,7 +522,7 @@ If not yet initialised, `git status` will report that this is not a Git reposito
 
 Debugging approach: reproduce the failure, identify the layer, collect relevant evidence, make a minimal change, add a regression test, rerun the same checks and document remaining uncertainty. Avoid unnecessary rebuilds or retraining when a targeted change is sufficient.
 
-## 18. Glossary and evidence checklist
+## 16. Glossary and evidence checklist
 
 | Term | Meaning |
 |---|---|
