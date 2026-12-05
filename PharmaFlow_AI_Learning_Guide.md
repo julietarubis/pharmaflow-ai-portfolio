@@ -83,8 +83,6 @@ This is a conceptual view, not a complete source-level call graph. The dashboard
 6. Results are returned in a structured format; the dashboard presents them.
 7. Monitoring and audit mechanisms provide evidence of activity where implemented.
 
-**Key design lesson:** use an LLM for language understanding when useful, but do not delegate arithmetic, authorisation or critical business decisions to probabilistic text generation.
-
 ## 2. Development roadmap
 
 | Phase | Capability delivered | Evidence / boundary |
