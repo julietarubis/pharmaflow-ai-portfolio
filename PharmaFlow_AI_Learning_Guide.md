@@ -141,8 +141,6 @@ The second phase improved sidebar navigation, risk charts, CSV export and procur
 
 Learn the difference between displaying a stored value and calculating a new metric. Charts must have clear units, dates and denominators. A CSV export should contain only fields the user's role is allowed to see. Streamlit reruns scripts after interactions; session state and backend persistence have different purposes.
 
-**Exercise:** identify three metrics visible in the dashboard and trace their source. Explain how you would prevent a misleading chart when a medicine is expired or has no demand history.
-
 ## 5. V3 — LangGraph agents
 
 ### What changed
